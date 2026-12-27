@@ -1,0 +1,14 @@
+# Preserve source data bytes and avoid line-ending conversion on raw inputs.
+*.csv -text
+*.json -text
+*.md -text
+
+# Keep generated binary deliverables intact across platforms.
+*.pdf binary
+*.png binary
+*.sqlite binary
+
+# Use stable LF endings for source and project documentation.
+*.py text eol=lf
+*.sql text eol=lf
+*.ipynb text eol=lf

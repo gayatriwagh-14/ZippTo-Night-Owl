@@ -1,0 +1,41 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.tox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+build/
+dist/
+*.egg-info/
+
+# Notebook and local tooling state
+.ipynb_checkpoints/
+.vscode/
+
+# Generated intermediate data and databases
+outputs/cleaned_data/*
+!outputs/cleaned_data/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Local logs and secrets
+*.log
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# OS files
+Thumbs.db
+.DS_Store
